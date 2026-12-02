@@ -1,35 +1,51 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,60:3a0509,100:e11d2e&height=230&section=header&text=Hi,%20I'm%20Shahith&fontColor=ffffff&fontSize=58&fontAlignY=40&desc=Web%20App%20Developer&descAlignY=62&descSize=22" width="100%" alt="Hi, I'm Shahith - Web App Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,60:3a0509,100:e11d2e&height=230&section=header&text=Hi,%20I'm%20Shahith&fontColor=ffffff&fontSize=58&fontAlignY=40&desc=Computer%20Science%20Engineering%20Student&descAlignY=62&descSize=22" width="100%" alt="Hi, I'm Shahith" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=E11D2E&center=true&vCenter=true&width=520&lines=Full-Stack+%7C+Web+%26+Mobile+Apps;CSE+Final+Year+Student;Building+clean+UIs+and+solid+backends" alt="Typing intro" />
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-e11d2e?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shahith-006.web.app/)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-e11d2e?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shahith-006.web.app)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=e11d2e)](https://www.linkedin.com/in/shahith-s/)
 [![Email](https://img.shields.io/badge/EMAIL-e11d2e?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shahith6369@gmail.com)
 [![Resume](https://img.shields.io/badge/RESUME-000000?style=for-the-badge&logo=googledrive&logoColor=e11d2e)](https://drive.google.com/file/d/1Jh5FxH5wGys_NlJH5eAN8tLONKm2zlO_/view?usp=drive_link)
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" height="2" alt="" />
+---
 
 ## About Me
 
-Computer Science Engineering student at **University College of Engineering, Nagercoil**, graduating in **July 2027**. I enjoy turning ideas into working web and mobile apps, from the interface people see to the backend and database behind it.
-
+Final-year Computer Science Engineering student at **University College of Engineering, Nagercoil**, graduating in **July 2027**. I enjoy turning ideas into working web, mobile and desktop apps, from the interface people see to the backend and database behind it.
 
 ### What drives me
 
-I like building things that solve a real, everyday problem, such as arranging exam halls automatically, tracking a bus live, or activating a SIM without paperwork. I keep learning by shipping projects and trying real tools.
+I like building things that solve a real, everyday problem, such as arranging exam halls automatically, tracking a bus live, activating a SIM without paperwork, or billing a supermarket. I keep learning by shipping projects and trying real tools.
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" height="2" alt="" />
+---
 
 ## Featured Projects
 
 <table>
 <tr>
+<td width="50%" valign="top">
+
+### Hajara Ilm Academy
+**Team project: online academy platform**
+
+Online academy for women and girls offering a six-month Islamic learning programme in Tamil. Contributed to the admin panel and the payment integration.
+
+**Impact**
+- Admin panel for batches, students and certificates
+- Razorpay payments with verification
+- PDF receipts after payment
+
+**Tech:** React, Spring Boot, Razorpay
+
+[Live site](https://hajarailmacademy.pages.dev) · [View repo](https://github.com/Saheera-006/Hajra-ilm-Academy)
+
+</td>
 <td width="50%" valign="top">
 
 ### Exam Seating Arrangement
@@ -47,6 +63,8 @@ Automatically places students in exam halls and emails them their seating detail
 [View repo](https://github.com/Shahith645/exam-seating-arrangement)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### SIM Activation Portal
@@ -62,6 +80,23 @@ Validates a SIM, checks the customer, updates the address and verifies ID proof 
 **Tech:** Spring Boot, JPA, MySQL
 
 [View repo](https://github.com/Shahith645/sim-validation)
+
+</td>
+<td width="50%" valign="top">
+
+### Supermarket Management System
+**Desktop billing app**
+
+Billing software for a supermarket with a GST-aware product catalogue and barcode billing.
+
+**Impact**
+- Fast barcode billing
+- Bill history in one place
+- Admin area for staff, attendance and salary
+
+**Tech:** Electron
+
+[View repo](https://github.com/Shahith645/Billing-Software)
 
 </td>
 </tr>
@@ -85,6 +120,25 @@ Shows buses live on a map so passengers know when to expect them.
 </td>
 <td width="50%" valign="top">
 
+### Fitness Tracker (FitTrack)
+**Desktop workout tracker**
+
+Log sets, reps and weight by muscle group, with a rest timer and progressive overload support.
+
+**Impact**
+- Body weight tracking and goals
+- Streak achievements
+- Charts of your progress
+
+**Tech:** Electron, React, Recharts
+
+[View repo](https://github.com/Shahith645/Fitness-Tracker)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### Habit Tracker (DayTrack)
 **Desktop productivity dashboard**
 
@@ -103,7 +157,7 @@ Plan your day and track habits in a clean dark dashboard that runs as a Windows 
 </tr>
 </table>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" height="2" alt="" />
+---
 
 ## Tech Stack
 
@@ -115,11 +169,11 @@ Plan your day and track habits in a clean dark dashboard that runs as a Windows 
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=html,css,figma,flutter&theme=dark" alt="Frontend" />
+<img src="https://skillicons.dev/icons?i=html,css,react,figma,flutter&theme=dark" alt="Frontend" />
 
 **Backend and Database**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,spring,mysql&theme=dark" alt="Backend" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,spring,mysql,electron&theme=dark" alt="Backend" />
 
 **Tools and Deployment**
 
@@ -127,7 +181,7 @@ Plan your day and track habits in a clean dark dashboard that runs as a Windows 
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" height="2" alt="" />
+---
 
 ## GitHub Analytics
 
@@ -138,26 +192,25 @@ Plan your day and track habits in a clean dark dashboard that runs as a Windows 
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Shahith645&theme=dark&background=000000&ring=e11d2e&fire=e11d2e&currStreakLabel=e11d2e&border=3a0509" alt="Streak" />
-
+<img src="https://streak-stats.demolab.com/?user=Shahith645&theme=dark&background=000000&ring=e11d2e&fire=e11d2e&currStreakLabel=e11d2e&border=3a0509" alt="Streak" />
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" height="2" alt="" />
+---
 
 ## Current Focus and Interests
 
 ```js
 const shahith = {
-  role: "Web App Developer",
+  role: "Computer Science Engineering student",
   education: "B.E. Computer Science Engineering (7th semester)",
-  currentlyLearning: ["Spring Boot", "REST APIs", "DevOps / CI-CD"],
-  interests: ["Full-stack web apps", "Mobile apps", "UI/UX design"],
-  lookingFor: "Internships and entry-level developer roles",
+  currentlyLearning: ["Spring Boot", "REST APIs", "Express.js", "DevOps / CI-CD"],
+  interests: ["Full-stack web apps", "Mobile and desktop apps", "UI/UX design"],
+  lookingFor: "Internships and entry-level software roles",
 };
 ```
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" height="2" alt="" />
+---
 
 ## Beyond Code
 
@@ -170,7 +223,7 @@ const shahith = {
 </tr>
 </table>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" height="2" alt="" />
+---
 
 ## Let's Connect
 
@@ -178,7 +231,7 @@ const shahith = {
 
 Always open to discussing new projects, internships, or opportunities where I can learn and contribute.
 
-[![Portfolio](https://img.shields.io/badge/VISIT_PORTFOLIO-e11d2e?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shahith-006.web.app/)
+[![Portfolio](https://img.shields.io/badge/VISIT_PORTFOLIO-e11d2e?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shahith-006.web.app)
 [![Email](https://img.shields.io/badge/SEND_EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=e11d2e)](mailto:shahith6369@gmail.com)
 [![Resume](https://img.shields.io/badge/VIEW_RESUME-e11d2e?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1Jh5FxH5wGys_NlJH5eAN8tLONKm2zlO_/view?usp=drive_link)
 
